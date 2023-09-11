@@ -1,1 +1,4 @@
-Welcome to the your-tribe-squad-page wiki!
+# Welkom bij onze Wiki
+In deze wiki laten we onze werkwijze zien en ons werkproces.
+
+
