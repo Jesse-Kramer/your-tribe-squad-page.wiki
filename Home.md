@@ -9,4 +9,4 @@ In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op d
 
 [4. Integreren ✈️](https://github.com/OvenMagnetron/your-tribe-squad-page/wiki/4.-Integreren-%E2%9C%88%EF%B8%8F)
 
-[5. Testen ✅](https://github.com/OvenMagnetron/your-tribe-squad-page/wiki/4.-Testen-%E2%9C%88%EF%B8%8F)
+[5. Testen ✅](https://github.com/OvenMagnetron/your-tribe-squad-page/wiki/5.-Testen-%E2%9C%85)
