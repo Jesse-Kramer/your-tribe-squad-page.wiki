@@ -21,3 +21,6 @@ Tijdens het bouwen van de pagina kwam Jesse erachter dat het toch wat lastiger w
 ## Integreren
 
 ## Testen
+
+[1. Analyseren](https://github.com/OvenMagnetron/your-tribe-squad-page/wiki/1.-Analyseren%F0%9F%95%B5%F0%9F%8F%BB)
+
