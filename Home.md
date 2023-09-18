@@ -3,3 +3,5 @@ In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op d
 
 [1. Analyseren](https://github.com/OvenMagnetron/your-tribe-squad-page/wiki/1.-Analyseren%F0%9F%95%B5%F0%9F%8F%BB)
 
+[2. Ontwerpen 🎨](https://github.com/OvenMagnetron/your-tribe-squad-page/wiki/2.-Ontwerpen-%F0%9F%8E%A8)
+
