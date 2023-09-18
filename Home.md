@@ -1,5 +1,5 @@
 # Welkom bij onze Wiki
-In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op de links om naar de verschillende werkprocessen te gaan. 
+In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op de links om de verschillende werkprocessen te zien. 
 
 [1. Analyseren 🕵🏻](https://github.com/OvenMagnetron/your-tribe-squad-page/wiki/1.-Analyseren%F0%9F%95%B5%F0%9F%8F%BB)
 
