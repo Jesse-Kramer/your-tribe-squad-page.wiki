@@ -12,4 +12,4 @@ In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op d
 
 [5. Testen ✅](https://github.com/OvenMagnetron/your-tribe-squad-page/wiki/5.-Testen-%E2%9C%85)
 
-[6. Reflectie 🤔](https://github.com/OvenMagnetron/your-tribe-squad-page/wiki/Reflectie-%F0%9F%A4%94)
+[Reflectie 🤔](https://github.com/OvenMagnetron/your-tribe-squad-page/wiki/Reflectie-%F0%9F%A4%94)
