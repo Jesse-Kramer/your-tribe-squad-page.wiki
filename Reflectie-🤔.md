@@ -1,5 +1,3 @@
-# Alles over onze samenwerking.
-
 ## RONDE 1
 ### Hoe ging onze samenwerking?
 
